@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.db
+*.db-wal
+*.db-shm
+backups/*
+!backups/.gitkeep
+database/*
+!database/.gitkeep
+*.log

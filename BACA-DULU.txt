@@ -1,0 +1,15 @@
+CARA PAKAI FISHYYY (tinggal klik)
+
+1. Pasang Node.js LTS terbaru, minimal v22.5 (sekali saja): https://nodejs.org
+2. Ekstrak folder ini.
+3. Windows : klik dua kali  MULAI.bat
+   Mac/Linux: jalankan  ./MULAI.sh
+4. Browser terbuka otomatis di http://localhost:3000
+   Login: lihat AKUN-LOGIN.txt (dibuat otomatis saat pertama jalan).
+5. Ingin melihat dashboard terisi data? Biarkan MULAI.bat jalan, lalu klik SIMULATOR.bat
+   (data palsu, berlabel SIMULASI).
+
+Catatan
+- Data tersimpan di folder database/. Cadangan: npm run backup
+- Untuk Wokwi/ESP32 sungguhan, server harus online (hosting HTTPS), lihat README.md.
+- Ubah pengaturan lewat file .env.

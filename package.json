@@ -1,0 +1,19 @@
+{
+  "name": "fishyyy",
+  "version": "1.1.0",
+  "description": "FISHYYY - Smart Pond monitoring & control (backend + website)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "sim": "node simulator.js",
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "backup": "node scripts/backup.js",
+    "restore": "node scripts/restore.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
